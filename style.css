@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 1000px;
+    margin: auto;
+    background: #202225;
+    color: white;
+}
+
+h1 {
+    text-align:center;
+}
+
+input {
+    width:100%;
+    padding:10px;
+    font-size:18px;
+}
+
+.channel {
+    background:#2f3136;
+    padding:10px;
+    margin-top:20px;
+    cursor:pointer;
+}
+
+.message {
+    background:#36393f;
+    padding:10px;
+    margin:5px;
+    border-radius:5px;
+}
+
+.timestamp {
+    color:#aaa;
+    font-size:12px;
+}
